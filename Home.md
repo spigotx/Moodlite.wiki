@@ -1,9 +1,73 @@
 # Table of Contents
 <!--ts-->
-   * [SPIFFS](#spiffs)
+   * [Web interface](#web-interface)
+      * [First setup](#first-setup)
+      * [Web interface usage](#web-interface-usage)
+         * [Led tab](#led-tab)
+         * [Settings tab](#settings-tab)
+         * [WiFi tab](#wifi-tab)
    * [Usage](#usage)
       * [Timezone settings](#timezone)
+   * [SPIFFS](#spiffs)
 <!--te-->
+
+# Web interface
+## First setup
+After uploading program (ino file) and SPIFFS (data folder). You need to connect to device for the first time (use the default IP 192.168.100.250)
+
+![alt text](https://github.com/spigotx/Moodlite/blob/master/_files/moodlite_wiki_ap_page.png)
+
+Fill data in a column:
+- SSID - name of your WiFi network
+- Password - password of your WiFi
+- Name - name you would like to use for device
+
+And press "Set" button. If necessary provide power restart. 
+
+## Web interface usage
+### LED tab
+
+![alt text](https://github.com/spigotx/Moodlite/blob/master/_files/moodlite_wiki_led_page_1.png)
+![alt text](https://github.com/spigotx/Moodlite/blob/master/_files/moodlite_wiki_led_page_2.png)
+
+This tab provides LEDs parameters, such as Brightness, Speed for patterns, etc.
+
+**Backlight** - turn On/Off LEDs if automatic backlight parameter is turned off (form more information use: Settings tab)
+
+**Allow modification** - turn On/Off possibility to change Brighntess, Speed and LED color. If you want to store these parameters in memory turn this switch On, then change parameters and turn switch Off.
+
+**Brightness** - LED brightness.
+
+**Speed** - LED patterns speed.
+
+**LED Color** - LED color (Pattern 0). After you click into "input box", colorpicker will show. After choosing color press color picker icon (in the right corner of color picker).
+
+**Pattern** - different kind of patterns for LEDs, except Pattern 0. Pattern 0 set all LEDs in one color (LED Color property).
+
+### Settings tab
+![alt text](https://github.com/spigotx/Moodlite/blob/master/_files/moodlite_wiki_settings_page.png)
+
+**Display On Enabled** - Enables/Disable automatic backlight during "Display On" time.
+
+**NTP server** - NTP server to sync with time form automatic backlight. 
+
+**Nr. of LEDs** - number of LEDs connected.
+
+### WiFi tab
+
+![alt text](https://github.com/spigotx/Moodlite/blob/master/_files/moodlite_wiki_wifi_page.png)
+
+Your local WiFi settings.
+# Usage
+## Timezone
+For your time zone, you need to modify Timezone part of the code. [See](https://github.com/JChristensen/Timezone) for details.
+````c
+// Central European Time (Frankfurt, Paris)
+// Central European Summer Time
+TimeChangeRule tchrCest = { "CEST", Last, Sun, Mar, 2, 120 };
+// Central European Standard Time
+TimeChangeRule tchrCet = { "CET", Last, Sun, Oct, 3, 60 };
+````
 
 # SPIFFS
 ## Install SPIFFS
@@ -15,13 +79,3 @@ Then follow the same procedure as shown in the picture:
 
 ![alt text](https://github.com/spigotx/Moodlite/blob/master/_files/SPIFFS.png)
 
-# Usage
-# Timezone
-For your time zone, you need to modify Timezone part of the code. [See](https://github.com/JChristensen/Timezone) for details.
-````c
-// Central European Time (Frankfurt, Paris)
-// Central European Summer Time
-TimeChangeRule tchrCest = { "CEST", Last, Sun, Mar, 2, 120 };
-// Central European Standard Time
-TimeChangeRule tchrCet = { "CET", Last, Sun, Oct, 3, 60 };
-````
