@@ -9,6 +9,7 @@
    * [Usage](#usage)
       * [Timezone settings](#timezone)
    * [SPIFFS](#spiffs)
+   * [FAQ](#faq)
 <!--te-->
 
 # Web interface
@@ -81,3 +82,16 @@ Then follow the same procedure as shown in the picture:
 
 ![alt text](https://github.com/spigotx/Moodlite/blob/master/_files/SPIFFS.png)
 
+# FAQ
+## Wrong WiFi credentials (Bootloops)
+Change this:
+````c
+// Erase EEPROM
+//eraseEEPROM();
+````
+to this: 
+````c
+// Erase EEPROM
+eraseEEPROM();
+````
+Than flash the program again, let it boot and comment out the function (as it was before) and flash again .
