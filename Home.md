@@ -51,7 +51,9 @@ This tab provides LEDs parameters, such as Brightness, Speed for patterns, etc.
 
 **NTP server** - NTP server to sync with time form automatic backlight. 
 
-**Nr. of LEDs** - number of LEDs connected.
+**Nr. of LEDs/Corner** - number of LEDs in Tiles corner.
+
+**Total Nr. of LEDs** - total number of LEDs connected.
 
 ### WiFi tab
 
