@@ -14,7 +14,9 @@
 
 # Web interface
 ## First setup
-After uploading program (ino file) and SPIFFS (data folder). You need to connect to device for the first time (use the default IP 192.168.100.250)
+1. Upload program (ino file) and SPIFFS (data folder),
+2. Connect to Moodlite AP (over WiFi),
+3. Use the default IP 192.168.100.250 in your internet browser.
 
 ![alt text](https://github.com/spigotx/Moodlite/blob/master/_files/moodlite_wiki_ap_page.png)
 
