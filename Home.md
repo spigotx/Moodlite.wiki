@@ -51,6 +51,9 @@ Before upload program to arduino, you need to change basic settings in program
 	const char* WIFI_AP_PASSWORD = "Moodlite";
 #endif
 ````
+If you have a boot problem after program upload, do a power reset (or with reset button on ESP device)
+
+
 ## First setup
 1. Upload program (ino file) and SPIFFS (data folder),
 2. Connect to Moodlite
