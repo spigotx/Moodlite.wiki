@@ -1,7 +1,9 @@
 # Table of Contents
 <!--ts-->
-   * [Web interface](#web-interface)
+   * [Installation](#installation)
+      * [Basic settings](#basic-settings)
       * [First setup](#first-setup)
+   * [Web interface](#web-interface)
       * [Web interface usage](#web-interface-usage)
          * [Led tab](#led-tab)
          * [Settings tab](#settings-tab)
@@ -12,12 +14,52 @@
    * [FAQ](#faq)
 <!--te-->
 
-# Web interface
+# Installation
+## Basic settings
+Before upload program to arduino, you need to change basic settings in program
+````c
+// ------------------ Basic settings ------------------
+#define DEBUG_ON false		// flag to turn On/Off debugging    [True = On, False = Off]
+#define STATIC_IP true     	// flag to use static IP            [True = Static IP, False = DHCP]                                                          
+#define NTP_ON false            // flag to use NTP Server           [True = Use NTP server, False = Don't use NTP server]                                                   
+// ----------------------------------------------------
+
+
+// --- WiFi IP Settings ---
+#if STATIC_IP
+	// Static IP
+	IPAddress ipaWifiIP(192, 168, 100, 250);
+	IPAddress ipaWifiSubnet(255, 255, 255, 0);
+	IPAddress ipaWifiGateway(192, 168, 100, 1);
+	// If you don't wish to use DNS leave "ipaWifiDns" variable as it is, otherwise set yours DNS or Google DNS (8.8.8.8)
+	IPAddress ipaWifiDns(0, 0, 0, 0);
+	// Configure:
+	String sHostName = "Moodlite";
+	String sWifiSsd = "....";
+	String sWifiPassword = "....";
+#else
+	// WiFi AP (DHCP)
+	IPAddress ipaWifiApIP(192, 168, 100, 250);
+	IPAddress ipaWifiApGateway(192, 168, 100, 1);
+	IPAddress ipaWifiApSubnet(255, 255, 255, 0);
+	// Leave unconfigured:
+	String sHostName = "Moodlite";
+	String sWifiSsd = "";
+	String sWifiPassword = "";
+	// AP Password
+	// ! Must be at least 8 chars long
+	const char* WIFI_AP_PASSWORD = "Moodlite";
+#endif
+````
 ## First setup
 1. Upload program (ino file) and SPIFFS (data folder),
-2. Connect to Moodlite AP (over WiFi),
-3. Use the default IP 192.168.100.250 in your internet browser.
+2. Connect to Moodlite
 
+   a, Static IP - IP defined in program
+
+   b, DHCP - AP called Moodlite - Use the default IP 192.168.100.250 in your internet browser.
+
+# Web interface
 ![alt text](https://github.com/spigotx/Moodlite/blob/master/_files/moodlite_wiki_ap_page.png)
 
 Fill data in a column:
