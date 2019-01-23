@@ -41,6 +41,8 @@ Download the library [here](https://github.com/PaulStoffregen/Time/archive/maste
 ### PubSubClient
 Just use _Manage Libraries..._, search for `PubSubClient` and install it.
 
+![](https://i.imgur.com/0A9UWWJ.png)
+
 ### FastLED
 Just use _Manage Libraries..._, search for `FastLED` and install it.
 
