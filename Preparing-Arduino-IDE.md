@@ -35,6 +35,12 @@ Just use _Manage Libraries..._, search for `Timezone` and install it.
 ### Timer
 Download the library [here](https://github.com/JChristensen/Timer/archive/v2.1.zip) and add it by using _Add .ZIP Library..._
 
+### Time
+Download the library [here](https://github.com/PaulStoffregen/Time/archive/master.zip) and add it by using _Add .ZIP Library..._
+
+### PubSubClient
+Just use _Manage Libraries..._, search for `PubSubClient` and install it.
+
 ### FastLED
 Just use _Manage Libraries..._, search for `FastLED` and install it.
 
