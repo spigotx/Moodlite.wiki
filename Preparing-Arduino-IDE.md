@@ -33,7 +33,7 @@ Just use _Manage Libraries..._, search for `Timezone` and install it.
 ![](https://i.imgur.com/ZkAYL5F.png)
 
 ### Timer
-Download the library [here](https://github.com/JChristensen/Timer/archive/v2.1.zip) and add it by using _Add .ZIP Library..._
+Download the library [here](https://github.com/JChristensen/Timer/archive/master.zip) and add it by using _Add .ZIP Library..._
 
 ### Time
 Download the library [here](https://github.com/PaulStoffregen/Time/archive/master.zip) and add it by using _Add .ZIP Library..._
