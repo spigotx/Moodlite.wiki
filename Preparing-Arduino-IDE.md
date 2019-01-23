@@ -56,3 +56,8 @@ In order to upload the webserver files you need to add the SPIFFS support.
 4. Restart Arduino IDE and check the _Tools_ menu for `ESP8266 Sketch Data Upload`
 
 ![](https://i.imgur.com/2FBxwDV.png)
+
+## Loading the right settings
+Open the _Tools_ menu and set everything like shown below
+
+![](https://i.imgur.com/Dkq4JZP.png)
