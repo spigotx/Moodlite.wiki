@@ -2,7 +2,7 @@
 Download the newest version of Arduino IDE from [here](https://www.arduino.cc/en/main/software) and install it.
 
 ## Adding the ESP8266 to your boards
-1. Go to _File_ -> _Preferences_ and add `http://arduino.esp8266.com/stable/package_esp8266com_index.json` to the _Additional Boards Manager URLs_
+1. Go to _File_ -> _Preferences_ and add `http://arduino.esp8266.com/stable/package_esp8266com_index.json` to the _Additional Boards Manager URLs_. You can add multiple URLs, separating them with commas.
 
 ![](https://i.imgur.com/f8FWSBn.png)
 
