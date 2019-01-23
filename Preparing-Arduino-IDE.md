@@ -41,3 +41,10 @@ Just use _Manage Libraries..._, search for `FastLED` and install it.
 ![](https://i.imgur.com/flDvxxT.png)
 
 ## Adding SPIFFS support
+In order to upload the webserver files you need to add the SPIFFS support.
+1. Download the tool [here](https://github.com/esp8266/arduino-esp8266fs-plugin/releases/download/0.3.0/ESP8266FS-0.3.0.zip)
+2. In your Arduino sketchbook directory, create tools directory if it doesn’t exist yet
+3. Unpack the tool into tools directory (the path will look like `<home_dir>/Arduino/tools/ESP8266FS/tool/esp8266fs.jar`)
+4. Restart Arduino IDE and check the _Tools_ menu for `ESP8266 Sketch Data Upload`
+
+![](https://i.imgur.com/2FBxwDV.png)
