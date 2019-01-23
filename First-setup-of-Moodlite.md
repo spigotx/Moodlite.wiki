@@ -8,4 +8,5 @@
 6. Before uploading check if the right COM port is selected in the _Tools_ menu -> _Port_ (after you connected the NodeMCU to your machine, of course)
 7. Then click the _Upload_ button (or press `CTRL+U`)
 8. When this worked without errors you now have to upload the web server files by using those menu items
+
 ![](https://raw.githubusercontent.com/spigotx/Moodlite/master/_files/SPIFFS.png)
